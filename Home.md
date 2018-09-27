@@ -1,1 +1,1 @@
-# This is the Homepage of the official JSLib Wiki
+# Welcome to the official JSLib Wiki
