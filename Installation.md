@@ -9,3 +9,9 @@ Or install the script using npm (it is missing a few features though!):
 ```
 > npm i svjsl --save
 ```
+
+## Disabling the console watermark
+If you don't want to have a watermark in your console or if there are multiple iframes on your page that use the JSLib (which will log multiple watermarks to the console), you can deactivate it by adding this attribute to the script tag:
+```html
+<script src="https://url.to/jslib.js" data-jsl_disablewatermark="true"></script>
+```
