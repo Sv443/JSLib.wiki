@@ -13,3 +13,5 @@ If you don't want to have a watermark in your console or if there are multiple i
 ```html
 <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/Sv443/jslib@1/jslib.js" data-jsl_disablewatermark="true"></script>
 ```
+
+In order to disable it in npm, you just have to add the `data-jsl_disablewatermark="true"` attribute to any script tag and you can even make an empty script tag.
