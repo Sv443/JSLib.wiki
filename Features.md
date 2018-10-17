@@ -97,8 +97,8 @@ Menu.close(id);
 Audio.demonstrate();
 // creates and plays a demo audio and uses the below functions so you can hear what you can do with it - try this first!
 
-Audio.new(id, src, type);
-// creates a new audio with specified id, source URL and type (must be either "mpeg" or "ogg")
+Audio.new(id, src);
+// creates a new audio with specified id and source URL
 
 Audio.play(id);
 // after you created an audio you can play it with this function utilizing the id
@@ -109,6 +109,10 @@ Audio.pause(id);
 Audio.volume(id, volume);
 // after you created an audio you can change the volume of it with this function utilizing the id
 // the volume attribute needs to be a float between 0.0 and 1.0
+
+Audio.loop(id, loop);
+// enables or disables the looping of an audio
+// loop must be true or false
 
 
 //Example: https://sv443.github.io/JSLib/demo.html
